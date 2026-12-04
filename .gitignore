@@ -1,0 +1,10 @@
+# NetBeans build output
+build/
+dist/
+nbproject/private/
+
+# Runtime save file (regenerated on exit)
+internship_data.dat
+
+# Local tool settings
+.claude/
